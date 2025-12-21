@@ -13,7 +13,7 @@
 // 新增：取得商品資料的函式
 function getProducts() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
-  const sheet = ss.getSheetByName('SHEETS1'); // 商品資料工作表
+  const sheet = ss.getSheetByName('Sheets1'); // 商品資料工作表
   
   if (!sheet) {
     const output = ContentService.createTextOutput(JSON.stringify({ error: '找不到商品資料工作表' }))

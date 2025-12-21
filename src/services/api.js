@@ -163,7 +163,8 @@ export const fetchProducts = async () => {
             image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
             variants: [],
             availableSizes: ['S', 'M', 'L'],
-            availableColors: ['Black', 'Beige']
+            availableColors: ['Black', 'Beige'],
+            category: '外套'
         },
         {
             id: 2,
@@ -172,7 +173,8 @@ export const fetchProducts = async () => {
             image: "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?auto=format&fit=crop&w=800&q=80",
             variants: [],
             availableSizes: ['S', 'M'],
-            availableColors: ['White', 'Pink']
+            availableColors: ['White', 'Pink'],
+            category: '上衣'
         },
         {
             id: 3,
@@ -181,7 +183,8 @@ export const fetchProducts = async () => {
             image: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=80",
             variants: [],
             availableSizes: ['S', 'M', 'L'],
-            availableColors: ['Navy', 'Gray']
+            availableColors: ['Navy', 'Gray'],
+            category: '各類下身'
         },
         {
             id: 4,
@@ -190,7 +193,8 @@ export const fetchProducts = async () => {
             image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
             variants: [],
             availableSizes: [],
-            availableColors: ['Brown', 'Black']
+            availableColors: ['Brown', 'Black'],
+            category: '配件'
         },
     ];
 };
